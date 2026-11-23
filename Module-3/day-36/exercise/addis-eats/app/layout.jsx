@@ -66,7 +66,7 @@ export default async function RootLayout({ children }) {
               </Link>
 
               {/* Dynamic Cart Badge Pill */}
-              <Link
+              {/* <Link
                 href="/cart"
                 className="flex items-center bg-[#f6e8dd] px-3 py-1 rounded-xl gap-2.5 font-bold text-[#8c6820]"
               >
@@ -77,7 +77,7 @@ export default async function RootLayout({ children }) {
                   </span>
                 </div>
                 <div>ETB 1,450</div>
-              </Link>
+              </Link> */}
 
               {/* Auth Controls */}
               {sessionId ? (
@@ -110,10 +110,8 @@ export default async function RootLayout({ children }) {
             </nav>
           </header>
 
-          {/* Main Container */}
           <main className="flex-1">{children}</main>
 
-          {/* Footer Component */}
           <footer className="bg-[#fbf5ef] border-t border-[#f0e2d3] px-6 md:px-16 pt-14 pb-8 text-[#6e5e54]">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
               {/* Column 1 */}

@@ -17,7 +17,6 @@ export default function RevenueChart({ data }) {
 
   return (
     <div className="space-y-10">
-      {/* 1. Revenue Bar Chart */}
       <div className="bg-white p-6 rounded-2xl border border-[#f0e2d3] shadow-sm space-y-4">
         <div>
           <h2 className="font-serif text-xl font-bold text-[#2c1a11]">
@@ -28,7 +27,6 @@ export default function RevenueChart({ data }) {
           </p>
         </div>
 
-        {/* Fixed Height Chart Container */}
         <div className="h-72 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={data}>
@@ -54,7 +52,6 @@ export default function RevenueChart({ data }) {
         </div>
       </div>
 
-      {/* 2. Orders-Per-Day Line Chart */}
       <div className="bg-white p-6 rounded-2xl border border-[#f0e2d3] shadow-sm space-y-4">
         <div>
           <h2 className="font-serif text-xl font-bold text-[#2c1a11]">
@@ -65,7 +62,6 @@ export default function RevenueChart({ data }) {
           </p>
         </div>
 
-        {/* Fixed Height Chart Container */}
         <div className="h-72 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={data}>
@@ -93,7 +89,6 @@ export default function RevenueChart({ data }) {
         </div>
       </div>
 
-      {/* 3. Accessible Screen-Reader Data Table Fallback */}
       <div className="bg-white p-6 rounded-2xl border border-[#f0e2d3] shadow-sm space-y-4">
         <h3 className="font-serif text-lg font-bold text-[#2c1a11]">
           Tabular Sales & Volume Data (Screen Reader Accessible)

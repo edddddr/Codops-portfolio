@@ -7,18 +7,15 @@ import { notFound } from "next/navigation";
 import { useCart } from "../../providers";
 
 export default function DishDetailPage({ params }) {
-  // Un-wrap dynamic params in Next.js 15
   const resolvedParams = use(params);
   const { id } = resolvedParams;
 
   const { addToCart } = useCart();
 
-  // Component State for Interactivity
   const [dish, setDish] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
 
-  // User Options State
   const [spiceLevel, setSpiceLevel] = useState("Traditional");
   const [injeraBase, setInjeraBase] = useState("Standard");
   const [quantity, setQuantity] = useState(1);

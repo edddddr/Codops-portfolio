@@ -22,7 +22,6 @@ export default async function DashboardPage() {
     { id: "ORD-107", date: "2025-10-18", totalETB: 2400 },
   ];
 
-  // Aggregate daily revenue and order counts on the server
   const dailySummaryMap = rawOrders.reduce((acc, order) => {
     if (!acc[order.date]) {
       acc[order.date] = { date: order.date, revenueETB: 0, orderCount: 0 };
@@ -45,7 +44,6 @@ export default async function DashboardPage() {
         </h1>
       </div>
 
-      {/* Render Chart Shell */}
       <RevenueChart data={dailySummary} />
     </div>
   );
