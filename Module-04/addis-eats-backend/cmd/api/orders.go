@@ -147,6 +147,19 @@ func (app *application) patchOrder(w http.ResponseWriter, r *http.Request) {
 }
 
 
-func (app *application) cancelOrder(w http.ResponseWriter, r *http.Request){
+func (app *application) cancelOrder(w http.ResponseWriter, r *http.Request) {
+	id, err := readID(r)
+	if err != nil {
+		app.notFound(w, "order not found")
+		return
+	}
 
+	updatedOrder, err := app.orders.UpdateStatus(id, order.StatusCancelled)
+	if err != nil {
+		app.handleError(w, r, err) 
+		return
+	}
+
+	w.Header().Set("Cache-Control", "no-store")
+	writeJSON(w, http.StatusOK, envelope{"data": updatedOrder})
 }

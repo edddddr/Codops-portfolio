@@ -18,6 +18,7 @@ const (
 	StatusCooking
 	StatusOnTheWay
 	StatusDelivered
+	StatusCancelled
 )
 
 // String satisfies fmt.Stringer to provide human-readable text representations.
@@ -33,6 +34,8 @@ func (s Status) String() string {
 		return "on_the_way"
 	case StatusDelivered:
 		return "delivered"
+	case Statuscancelled:
+		return "canceld"
 	default:
 		return "unknown"
 	}
